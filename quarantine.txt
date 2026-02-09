@@ -1,0 +1,6 @@
+{"timestamp": "2026-02-08 16:03:08", "payload": "SELECT * FROM users WHERE username='admin'", "attacks": ["SQL_INJECTION"]}
+{"timestamp": "2026-02-08 16:04:03", "payload": "admin' OR '1'='1", "attacks": ["SQL_INJECTION"]}
+{"timestamp": "2026-02-08 16:04:07", "payload": "<script>alert('XSS')</script>", "attacks": ["XSS"]}
+{"timestamp": "2026-02-08 16:04:12", "payload": "../../../../etc/passwd", "attacks": ["PATH_TRAVERSAL", "PATH_TRAVERSAL", "PATH_TRAVERSAL", "PATH_TRAVERSAL", "PATH_TRAVERSAL"]}
+{"timestamp": "2026-02-08 16:04:13", "payload": "; cat /etc/passwd && whoami", "attacks": ["PATH_TRAVERSAL", "COMMAND_INJECTION", "COMMAND_INJECTION"]}
+{"timestamp": "2026-02-08 16:04:13", "payload": "<?xml version='1.0'?><!DOCTYPE foo [<!ENTITY xxe SYSTEM 'file:///etc/passwd'>]>", "attacks": ["PATH_TRAVERSAL", "XXE_INJECTION", "XXE_INJECTION"]}
